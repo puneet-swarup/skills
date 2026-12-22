@@ -8,7 +8,7 @@ Regenerate with `python build.py agensi spring-migration-review`.
 |---|---|---|
 | 1 | ZIP | see below |
 | 2 | Agensi tools | Skip. No image, video, voice or live-data service. |
-| 3 | Logo | spring-migration-review/icon.png |
+| 3 | Logo | spring-migration-review/spring-migration-review-icon.png |
 | 4 | Name | spring-migration-review |
 | 5 | Summary | see below |
 | 6 | Description | see below |
@@ -39,7 +39,7 @@ Skip. No image, video, voice or live-data service.
 ## 3. Logo
 
 ````
-spring-migration-review/icon.png
+spring-migration-review/spring-migration-review-icon.png
 ````
 
 ## 4. Name

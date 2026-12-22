@@ -235,7 +235,7 @@ def cmd_agensi(args):
         rows = [
             ("ZIP", "{0}.zip\n{1}".format(skill, download_url(skill))),
             ("Agensi tools", "Skip. No image, video, voice or live-data service."),
-            ("Logo", "{}/icon.png".format(skill)),
+            ("Logo", "{0}/{0}-icon.png".format(skill)),
             ("Name", meta.get("name", skill)),
             ("Summary", sec.get("summary", "")),
             ("Description", sec.get("description", "")),

@@ -8,7 +8,7 @@ Regenerate with `python build.py agensi spring-logging-hygiene`.
 |---|---|---|
 | 1 | ZIP | see below |
 | 2 | Agensi tools | Skip. No image, video, voice or live-data service. |
-| 3 | Logo | spring-logging-hygiene/icon.png |
+| 3 | Logo | spring-logging-hygiene/spring-logging-hygiene-icon.png |
 | 4 | Name | spring-logging-hygiene |
 | 5 | Summary | see below |
 | 6 | Description | see below |
@@ -39,7 +39,7 @@ Skip. No image, video, voice or live-data service.
 ## 3. Logo
 
 ````
-spring-logging-hygiene/icon.png
+spring-logging-hygiene/spring-logging-hygiene-icon.png
 ````
 
 ## 4. Name

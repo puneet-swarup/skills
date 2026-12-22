@@ -8,7 +8,7 @@ Regenerate with `python build.py agensi spring-audit-coverage`.
 |---|---|---|
 | 1 | ZIP | see below |
 | 2 | Agensi tools | Skip. No image, video, voice or live-data service. |
-| 3 | Logo | spring-audit-coverage/icon.png |
+| 3 | Logo | spring-audit-coverage/spring-audit-coverage-icon.png |
 | 4 | Name | spring-audit-coverage |
 | 5 | Summary | see below |
 | 6 | Description | see below |
@@ -39,7 +39,7 @@ Skip. No image, video, voice or live-data service.
 ## 3. Logo
 
 ````
-spring-audit-coverage/icon.png
+spring-audit-coverage/spring-audit-coverage-icon.png
 ````
 
 ## 4. Name
